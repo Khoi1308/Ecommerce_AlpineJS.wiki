@@ -1,4 +1,5 @@
-## Add product
+## Product
+### Add 
 ```mermaid
 flowchart TD
     B[Category] --add--> A[Product] --add--> C[Clothing] --add--> E1[Inventory]
