@@ -19,3 +19,11 @@
 2. **Advanced**
 - Suggest optimal voucher: Automatically recommend the voucher that offers the highest savings
 - Stack vouchers: Combine multiple vouchers (if is_stackable = true)
+
+# Promotion
+## Admin
+- CRUD promotion
+- Apply/Remove promotions to products/categories
+- Active/Deactive promotions
+- Analytics & reports
+- Cronjob (auto expire, price updates - coming soon) 
