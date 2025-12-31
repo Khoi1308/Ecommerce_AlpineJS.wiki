@@ -1,2 +1,0 @@
-# Purpose & Scope
-# Tech stack
