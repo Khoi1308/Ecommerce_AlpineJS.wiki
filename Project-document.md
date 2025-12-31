@@ -1,3 +1,4 @@
+# FUNCTIONAL SPECIFICATIONS
 ## Product
 ### Add 
 ```mermaid
@@ -25,3 +26,5 @@ flowchart TD
   Check --Fail: +quantity product--> I
   Check --Success: Add--> O
 ```
+## Campaign module
+a)
